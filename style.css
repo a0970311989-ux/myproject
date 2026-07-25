@@ -1,0 +1,21 @@
+body{
+    background-image:url(1406331.png);
+    background-size:cover;
+    text-align:center;
+}
+h1{
+    color: white;
+    font-size: 60px;
+    margin:65px 0 30px 0;
+
+}
+p{
+    color: black;
+    font-size: 25px;
+}
+#功能1{
+    color: white;
+    font-size: 16px;
+
+
+}
